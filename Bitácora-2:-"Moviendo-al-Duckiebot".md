@@ -1,0 +1,1 @@
+Este desafío no presentó mayor dificultad para mí, puesto que en clases quedó explicado de manera muy clara el funcionamiento de la plataforma Git, por otro lado, me resultó bastante intuitivo agregar los comportamientos al Duckiebot. En conclusión, el desafío me resultó fácil, lo que fue bastante gratificante.
